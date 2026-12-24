@@ -10,9 +10,9 @@ const turner = {
 ```
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0xturner/0xturner/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0xturner/0xturner/output/github-contribution-grid-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/0xturner/0xturner/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0xturner/0xturner/output/hop-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0xturner/0xturner/output/hop-light.svg" />
+  <img alt="A ball hopping across my GitHub contributions" src="https://raw.githubusercontent.com/0xturner/0xturner/output/hop-light.svg" />
 </picture>
 
-_generated with [Platane/snk](https://github.com/Platane/snk)_
+_generated with [0xturner/hop](https://github.com/0xturner/hop)_
