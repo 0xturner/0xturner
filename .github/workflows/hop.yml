@@ -13,15 +13,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: 0xturner/hop@main
-      # The snake workflow owns the "output" branch, so this one has its own.
-      - name: Publish to the hop-output branch
+      - name: Publish to the output branch
         working-directory: dist
         env:
           REMOTE: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}
         run: |
-          git init -b hop-output
+          git init -b output
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add .
           git commit -m "Update hop"
-          git push --force "$REMOTE" hop-output
+          git push --force "$REMOTE" output
